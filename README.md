@@ -4,7 +4,7 @@
 
 카페 키오스크 만들기 실습 진행
 
-    반복문과 조건문을 체득 + Git 활용을 연습하기 위한 간단한 실습
+반복문과 조건문을 체득 + Git 활용을 연습하기 위한 간단한 실습
         > https://github.com/top3339/kant-cafe-kiosk
 
 1. 문제.md를 참고하여 Git commit을 연습한다.
